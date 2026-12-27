@@ -8,9 +8,9 @@ it is my first time making my own custom RC aircraft which has a canard and has 
 for people who are intrested in RC planes or making their own Flight controllers 
 
 # Status
-Firmware 			: not started to code yet 
-Flight controller 	: still developing phase 
-actual aircraft		: designing phase 
+Firmware 			: not started to code yet .
+Flight controller 	: still developing phase .
+actual aircraft		: designing phase .
 
 # BOM
 will be uploaded soon 
